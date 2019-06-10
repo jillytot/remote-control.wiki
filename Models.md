@@ -8,20 +8,11 @@ User Model:
     created: “timestamp”,
     type: [“global mod”, “staff”], // To be deprecated & moved into status
     status: {
-        {
-            server_id: “status pertaining to this server”,
-            timeout: bool,
-            types: [“moderator”, “editor”],
-        },
-        { /* Status for additional servers */ }
+        timeout: bool,
+        types: [“moderator”, “editor”],
     },
     settings: {
-        {
-            server_id: “Global,
-            or robot_server id”,
-            color: “custom user color”,
-        },
-        { /* Settings for additional servers */ }
+        color: “custom user color”,
     }
     session: { /* Store the current session for validation */ },
 }
