@@ -1,5 +1,5 @@
 User Model: 
-`
+```json
 {
 username: “name of user”,
 check_username: “stored in db as lowercase username” //internal
@@ -20,4 +20,4 @@ settings: {
 	color: “custom user color”,
 	},
 session: {}, 
-} `
+} ```
