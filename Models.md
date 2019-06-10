@@ -1,6 +1,6 @@
 User Model: 
 
-```json
+```js
 {
     username: “name of user”,
     check_username: “stored in db as lowercase username” //internal
