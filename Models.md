@@ -23,6 +23,6 @@ User Model:
         },
         { /* Settings for additional servers */ }
     }
-        session: { /* Store the current session for validation */ },
+    session: { /* Store the current session for validation */ },
 }
 ```
