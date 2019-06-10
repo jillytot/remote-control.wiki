@@ -13,8 +13,7 @@ User Model:
             timeout: bool,
             types: [“moderator”, “editor”],
         },
-        {
-            …}
+        { /* Status for additional servers */ }
     },
     settings: {
         {
@@ -22,6 +21,8 @@ User Model:
             or robot_server id”,
             color: “custom user color”,
         },
-        session: { /* Store the current session for validation */ },
+        { /* Settings for additional servers */ }
     }
+        session: { /* Store the current session for validation */ },
+}
 ```
