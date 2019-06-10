@@ -22,6 +22,6 @@ User Model:
             or robot_server id”,
             color: “custom user color”,
         },
-        session: {},
+        session: { /* Store the current session for validation */ },
     }
 ```
