@@ -15,3 +15,8 @@ A user must join a server & become a member before any roles can be assigned to 
 This role can be named anything, and can optionally have a badge associated with it (v2). 
 Authority can be granted to each custom role. 
 Roles can can be assigned by anyone with the authority to assign roles. 
+
+Additional default ( canned ) roles: 
+@mod - Chat timeout / ban / kick users in chat & suspend them from controls. 
+@op - can access robot settings, create, suspend, or remove robots. 
+@admin - Has all authorities as owner, minus the ability to change owner, or server name. 
