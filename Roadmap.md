@@ -8,6 +8,9 @@ Admin / Accounts:
 * Suspend Servers
 * Unlist Servers
 * Private Servers 
+* Chat / Word filters
+* Reserved Words filter ( usernames, servers, robots ). 
+* Removal of offensive messages
 
 Robot Interface: 
 * GUI - button editor
@@ -17,7 +20,7 @@ Robot Interface:
 * Video controls (mute, volume etc...)
 
 Misc
-* Save chat messages 
+* Save chat messages - Mostly Done, needs colors for past users
 * Mobile Friendly GUI
 * Patreon - Use API to to automatically apply benefits to users
 * Terms of Service
