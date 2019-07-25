@@ -14,6 +14,7 @@ Robot Interface:
 * Admin Buttons 
 * Timed Refresh Buttons 
 * Robot TTS Routing - needs to distinguish channel apart from chat room. By default robots sharing the same chatroom should only be TTSing text sent on their respective channels, unless set otherwise by the robocaster. 
+* Video controls (mute, volume etc...)
 
 Misc
 * Save chat messages 
